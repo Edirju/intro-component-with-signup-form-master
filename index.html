@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+  <title>Frontend Mentor | Intro component with sign up form</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style type="text/tailwindcss">
+    @theme {
+      --color-Gray-900: hsl(249, 10%, 26%);
+      --color-Green-300: hsl(154, 65%, 68%);
+      --color-Green-400: hsl(154, 59%, 51%);
+      --color-Purple-350: hsl(246, 25%, 77%);
+      --color-Purple-700: hsl(248, 32%, 49%);
+      --color-Red-400: hsl(0, 100%, 74%);
+      --color-White: hsl(0, 100%, 100%);
+    }
+  </style>
+</head>
+
+<body
+  class="bg-(--Red-400) bg-[url(./assets/images/bg-intro-mobile.png)] md:bg-[url(./assets/images/bg-intro-desktop.png)] min-h-dvh flex items-center justify-center font-[Poppins] ">
+
+  <main
+    class="max-w-[1112px] px-6 py-12 my-16 flex flex-col gap-12 md:flex-row md:m-auto items-center"
+  >
+    <section
+      class="text-center md:text-left text-(--White) md:w-1/2 ">
+      <h1
+        class="text-3xl md:text-5xl font-bold leading-tight mb-6 ">
+        Learn to code by watching others
+      </h1>
+      <p
+        class="text-base md:text-lg opacity-75 text-pretty">
+        See how experienced developers solve problems in real-time. Watching scripted tutorials is great, but
+        understanding how developers think is invaluable.
+      </p>
+    </section>
+
+    <section class="w-full md:w-1/2 flex flex-col gap-6">
+      <div
+        class="bg-Purple-700 text-White/85 text-base text-center rounded-xl p-4 text-balance shadow-[0_8px_0_0_rgb(0_0_0/0.20)]">
+        <p>
+          <strong class="font-semibold">Try it free 7 days</strong> then $20/mo. thereafter
+        </p>
+      </div>
+
+      <form class="claim__form bg-White rounded-xl p-6 md:p-10 flex flex-col gap-5 shadow-2xl" id="registrationForm" novalidate>
+        <div class="relative ">
+          <label for="firstname" class="sr-only">First Name</label>
+          <input 
+            type="text" id="firstname" name="firstname" placeholder="First Name"
+            class="w-full p-4 border border-Purple-350 rounded-md focus:border-Purple-700 focus:ring-[1px] focus:ring-Purple-700/25 outline-none font-semibold text-sm text-Gray-900"
+          >
+          <p class="error-msg hidden text-xs text-Red-400 italic text-right mt-1">
+            First Name cannot be empty
+          </p>
+          <img src="./assets/images/icon-error.svg" alt="icon error" class="error-icon hidden absolute size-5 right-4 top-4">
+        </div>
+
+        <div class="relative ">
+          <label for="lastname" class="sr-only"></label>
+          <input 
+            type="text" id="lastname" name="lastname" placeholder="Last Name"
+            class="w-full p-4 border border-Purple-350 rounded-md focus:border-Purple-700 focus:ring-[1px] focus:ring-Purple-700/25 outline-none font-semibold text-sm text-Gray-900"
+          >
+          <p class="error-msg hidden text-xs text-Red-400 italic text-right mt-1"">
+            Last Name cannot be empty
+          </p>
+          <img src="./assets/images/icon-error.svg" alt="icon error" class="error-icon hidden absolute size-5 right-4 top-4">
+        </div>
+
+        <div class="relative ">
+          <label for="email" class="sr-only"></label>
+          <input type="email" name="email" id="email" placeholder="Email Address"
+            class="w-full p-4 border border-Purple-350 rounded-md focus:border-Purple-700 focus:ring-[1px] focus:ring-Purple-700/25 outline-none font-semibold text-sm text-Gray-900">
+          <p class="error-msg hidden text-xs text-Red-400 italic text-right mt-1">
+            Looks like this is not an email
+          </p>
+          <img src="./assets/images/icon-error.svg" alt="icon error" class="error-icon hidden absolute size-5 right-4 top-4">
+        </div>
+
+        <div class="relative ">
+          <label for="password" class="sr-only"></label>
+          <input type="password" id="password" name="password" placeholder="Password"
+            class="w-full p-4 border border-Purple-350 rounded-md focus:border-Purple-700 focus:ring-[1px] focus:ring-Purple-700/25 outline-none font-semibold text-sm text-Gray-900">
+          <p class="error-msg hidden text-xs text-Red-400 italic text-right mt-1">
+            Password cannot be empty
+          </p>
+          <img src="./assets/images/icon-error.svg" alt="icon error" class="error-icon hidden absolute size-5 right-4 top-4">
+        </div>
+
+        <button 
+          type="submit"
+          class="bg-Green-400 hover:bg-Green-300 text-White py-4 uppercase text-sm font-semibold rounded-md shadow-[inset_0_-4px_0_hsl(154_59%_47%)] hover:shadow-[inset_0_-4px_0_hsl(153_49%_61%)] transition-all cursor-pointer"
+          >
+          Claim your free trial
+        </button>
+
+        <p class="text-[.6875rem] text-Purple-350 text-center px-4 leading-relaxed">
+          By clicking the button, you are agreeing to our <strong class="text-Red-400">Terms and Services</strong>
+        </p>
+      </form>
+    </section>
+  </main>
+
+  <script src="./main.js"></script>
+</body>
+
+</html>
+
